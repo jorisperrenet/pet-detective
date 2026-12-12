@@ -8,33 +8,48 @@
     <script>
       try { document.documentElement.classList.toggle('dark', localStorage.getItem('theme') !== 'light'); } catch (e) {}
     </script>
-    <title>Pet Detective Solver — Solve Any Pet Detective Level Instantly</title>
-    <meta name="description" content="Solve any level of the puzzle game Pet Detective. Enter the grid and a high-performance Rust solver finds the optimal route in milliseconds, then animates the solution step by step." />
+    <title>Pet Detective Solver — Optimal Routes for All 2,558 Levels</title>
+    <meta name="description" content="Stuck on a Pet Detective level? Click in a few pets to find your level, then watch the shortest route step by step. Optimal solutions for all 2,558 levels of the Lumosity game." />
     <meta name="author" content="Joris Perrenet" />
-    <meta name="keywords" content="Pet Detective, Pet Detective solver, puzzle game solver, Rust solver, route optimisation, Joris Perrenet" />
     <link rel="canonical" href="https://jorisperrenet.com/pet-detective/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Pet Detective Solver — Solve Any Level Instantly" />
-    <meta property="og:description" content="Solve any Pet Detective level: a Rust-powered solver finds the optimal route and animates the solution step by step." />
+    <meta property="og:title" content="Pet Detective Solver — Optimal Routes for All 2,558 Levels" />
+    <meta property="og:description" content="Find your Pet Detective level and watch the shortest route step by step. Optimal solutions for all 2,558 levels." />
+    <meta property="og:site_name" content="Joris Perrenet" />
     <meta property="og:url" content="https://jorisperrenet.com/pet-detective/" />
     <meta property="og:image" content="https://jorisperrenet.com/screenshots/pet-detective.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Pet Detective Solver" />
-    <meta name="twitter:description" content="Solve any Pet Detective level instantly with a Rust-powered solver." />
+    <meta name="twitter:description" content="Optimal, animated solutions for all 2,558 Pet Detective levels." />
     <meta name="twitter:image" content="https://jorisperrenet.com/screenshots/pet-detective.png" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Pet Detective Solver",
-        "url": "https://jorisperrenet.com/pet-detective/",
-        "applicationCategory": "UtilityApplication",
-        "operatingSystem": "Any modern web browser",
-        "isAccessibleForFree": true,
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-        "description": "An unaffiliated solver that finds and animates an optimal route for any Pet Detective puzzle level."
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Pet Detective Solver",
+            "url": "https://jorisperrenet.com/pet-detective/",
+            "applicationCategory": "UtilityApplication",
+            "operatingSystem": "Any modern web browser",
+            "inLanguage": "en",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+            "image": "https://jorisperrenet.com/screenshots/pet-detective.png",
+            "author": { "@type": "Person", "name": "Joris Perrenet", "url": "https://jorisperrenet.com/" },
+            "description": "An unaffiliated solver that finds and animates the optimal route for all 2,558 levels of the puzzle game Pet Detective."
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Joris Perrenet", "item": "https://jorisperrenet.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://jorisperrenet.com/projects/" },
+              { "@type": "ListItem", "position": 3, "name": "Pet Detective Solver", "item": "https://jorisperrenet.com/pet-detective/" }
+            ]
+          }
+        ]
       }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
